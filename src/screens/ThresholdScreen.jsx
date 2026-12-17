@@ -13,7 +13,7 @@ export function ThresholdScreen({ ds }) {
   return (
     <>
       <div className="page-bar"><h1>Поріг ознаки Xкл</h1></div>
-      <div className="notice">Факт К1: Y &gt; Yгр. Рішення К1: X ≤ Xкл. Yгр = {num(model.yGate)}.</div>
+      <div className="notice">Партія акумуляторів. X це шум, мВ. Y це залишкова ємність, %. Факт К1: Y &gt; Yгр. Рішення К1: X ≤ Xкл. Yгр = {num(model.yGate)}.</div>
       <div className="readout-strip">
         <div className="readout-cell">
           <div className="readout-label">Xкл</div>

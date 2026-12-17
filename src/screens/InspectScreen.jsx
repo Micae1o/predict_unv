@@ -64,6 +64,7 @@ export function InspectScreen({ ds, enabled, pot, selected, custom, noiseX, insp
         <section className="inspect-right">
           <div className="sub-block" style={{ borderTop: 0, paddingTop: 0 }}>
             <h3>Прогноз Y</h3>
+            <p style={{ margin: "0 0 8px", fontSize: 13, color: "var(--color-ink-2)" }}>X це шум, мВ. Y це залишкова ємність партії акумуляторів, %.</p>
             <div className="readout-strip" style={{ borderBottom: 0, paddingTop: 0 }}>
               <div className="readout-cell">
                 <div className="readout-label">M[Y|X]</div>

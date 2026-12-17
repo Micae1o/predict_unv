@@ -11,7 +11,7 @@ export function BayesScreen({ ds }) {
     <>
       <div className="page-bar"><h1>Оптимальна класифікація</h1></div>
       <div className="notice">
-        Рівні ціни помилок. r = {num(model.r)}, Yгр = {num(model.yGate)}. λ = P(К2)/P(К1).
+        Партія акумуляторів. X це шум, мВ. Y це залишкова ємність, %. Рівні ціни помилок. r = {num(model.r)}, Yгр = {num(model.yGate)}. λ = P(К2)/P(К1).
       </div>
       <div className="readout-strip">
         <div className="readout-cell">

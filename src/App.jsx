@@ -5,11 +5,9 @@ import { DiscriminantScreen } from "./screens/DiscriminantScreen.jsx";
 import { ForecastScreen } from "./screens/ForecastScreen.jsx";
 import { InspectScreen } from "./screens/InspectScreen.jsx";
 import { PotentialScreen } from "./screens/PotentialScreen.jsx";
-import { TaskScreen } from "./screens/TaskScreen.jsx";
 import { ThresholdScreen } from "./screens/ThresholdScreen.jsx";
 
 const TABS = [
-  { id: "task", label: "Задача" },
   { id: "threshold", label: "Поріг" },
   { id: "forecast", label: "Прогноз Y" },
   { id: "bayes", label: "Оптимальна класифікація" },
@@ -34,7 +32,7 @@ const DS = {
 const INITIAL_POT = { alpha: "1", beta: "2", gates: "0, 0.5, 1", calculated: true };
 
 export default function App() {
-  const [tab, setTab] = useState("task");
+  const [tab, setTab] = useState("threshold");
   const [forecastXIdx, setForecastXIdx] = useState(1);
   const [enabled, setEnabled] = useState([true, true, true, true, true, true, true, true, true]);
   const [draft, setDraft] = useState({ alpha: INITIAL_POT.alpha, beta: INITIAL_POT.beta, gates: INITIAL_POT.gates });
@@ -50,9 +48,6 @@ export default function App() {
 
   let screen = null;
   switch (tab) {
-    case "task":
-      screen = <TaskScreen model={DS.normal} onOpen={setTab} />;
-      break;
     case "threshold":
       screen = <ThresholdScreen ds={DS} />;
       break;

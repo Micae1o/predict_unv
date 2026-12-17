@@ -54,7 +54,7 @@ export function ForecastScreen({ ds, xIdx, onX }) {
     <>
       <div className="page-bar"><h1>Прогноз Y</h1></div>
       <div className="notice">
-        Mx = {num(v.mx)}, σx = {num(v.sx)}, My = {num(v.my)}, σy = {num(v.sy)}. R1 = {num(v.r1)}, R2 = {num(v.r2)}.
+        Партія акумуляторів. X це шум, мВ. Y це залишкова ємність, %. Mx = {num(v.mx)}, σx = {num(v.sx)}, My = {num(v.my)}, σy = {num(v.sy)}. R1 = {num(v.r1)}, R2 = {num(v.r2)}.
         {" "}Перевірка W(My) = 1/(σy√(2π)): <strong>{num(model.check.got)}</strong> проти <strong>{num(model.check.expect)}</strong>.
       </div>
       <div className="readout-strip">
